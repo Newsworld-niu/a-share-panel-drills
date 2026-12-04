@@ -1,0 +1,5 @@
+numpy
+pandas
+jupyterlab
+# 仅在 W06 设 REFRESH_DATA = True 联网重拉数据时需要：
+# baostock
